@@ -1,0 +1,36 @@
+category: elevators
+label: Elevators
+group_label: Lift group
+# Technical attributes compared per equipment group. "mandatory" attributes gate eligibility,
+# "preferred" attributes feed the technical score only.
+attributes:
+  rated_load_kg:
+    id: LOAD
+    label: Rated load
+    unit: kg
+    parser: load_kg
+    header_hints: [rated load, duty, capacity, load]
+    requirement: mandatory
+    compare: ">="
+  speed_ms:
+    id: SPEED
+    label: Rated speed
+    unit: m/s
+    parser: speed_ms
+    header_hints: [speed]
+    requirement: preferred
+    compare: ">="
+  stops:
+    id: STOPS
+    label: Stops
+    unit: count
+    parser: integer
+    header_hints: [stops, floors served, floors]
+    requirement: info
+compliance_statements:
+  firefighting:
+    label: Firefighting lift compliance statement
+    applies_when_group_flag: firefighting
+    positive_patterns: ["compliance statement[^.]*firefighting lifts[^.]*comply", "firefighting lifts and comply"]
+technical_bonus_patterns:
+  regenerative drive: ["regenerative"]

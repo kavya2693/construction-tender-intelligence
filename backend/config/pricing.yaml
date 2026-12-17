@@ -1,0 +1,26 @@
+# USD per 1M tokens. Paid calls fail closed for any model missing here or marked unavailable.
+# Verify against the provider pricing page before any paid run and update retrieved_on.
+source_url: https://developers.openai.com/api/docs/pricing
+retrieved_on: "2026-12-17"
+models:
+  gpt-5-mini:
+    available: false
+    note: Shut down 2026-12-11 per the provider deprecations page.
+    input: 0.25
+    cached_input: 0.025
+    output: 2.00
+  gpt-6-luna:
+    available: true
+    input: 0.10
+    cached_input: 0.01
+    output: 0.50
+  gpt-6.1-terra:
+    available: true
+    input: 1.00
+    cached_input: 0.05
+    output: 5.00
+  gpt-5.4-mini:
+    available: true
+    input: 0.75
+    cached_input: 0.075
+    output: 4.50

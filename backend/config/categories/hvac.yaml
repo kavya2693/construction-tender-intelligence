@@ -1,0 +1,35 @@
+category: hvac
+label: HVAC plant
+group_label: Equipment group
+attributes:
+  cooling_capacity_kw:
+    id: CAP
+    label: Cooling capacity
+    unit: kW
+    parser: capacity_kw
+    header_hints: [cooling capacity, cooling duty, nominal capacity, capacity, duty]
+    requirement: mandatory
+    compare: ">="
+  efficiency_cop:
+    id: EFF
+    label: Efficiency (COP)
+    unit: COP
+    parser: cop
+    header_hints: [cop, efficiency, eer]
+    requirement: mandatory
+    compare: ">="
+  airflow_m3s:
+    id: AIR
+    label: Airflow
+    unit: m3/s
+    parser: airflow_m3s
+    header_hints: [airflow, air volume, supply air]
+    requirement: preferred
+    compare: ">="
+compliance_statements:
+  refrigerant:
+    label: Low-GWP refrigerant declaration
+    applies_when_group_flag: refrigerant
+    positive_patterns: ["refrigerant[^.]*gwp[^.]*(below|under|less than)", "low-gwp refrigerant"]
+technical_bonus_patterns:
+  variable speed: ["variable speed", "variable-speed", "ec fan"]
