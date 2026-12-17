@@ -1,0 +1,119 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  APP_MODE: offline
+  LIVE_CALLS_ENABLED: "false"
+  OPENAI_API_KEY: ""
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: tender
+          POSTGRES_PASSWORD: tender
+          POSTGRES_DB: tender_intelligence
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tender" --health-interval 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.12.13"
+      - run: uv sync --frozen
+      - run: uv run ruff check src tests ../datagen
+      - run: uv run ruff format --check src tests ../datagen
+      - run: uv run mypy
+      - run: uv run pytest -q
+      - name: Deterministic evaluation
+        run: uv run tender-intel eval deterministic
+      - name: Mock-model control cases
+        run: |
+          uv run tender-intel migrate
+          uv run python -m datagen.tenderdata --seed 7 --out ../data/generated/elevators-s7 --answers ../eval/answer_keys
+          uv run tender-intel seed
+          uv run tender-intel eval mock
+        env:
+          PYTHONPATH: ..
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
+
+  browser-smoke:
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: tender
+          POSTGRES_PASSWORD: tender
+          POSTGRES_DB: tender_intelligence
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tender" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.12.13"
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Start backend with a seeded synthetic tender
+        working-directory: backend
+        run: |
+          uv sync --frozen
+          uv run tender-intel migrate
+          (cd .. && backend/.venv/bin/python -m datagen.tenderdata --seed 7 --out data/generated/elevators-s7 --answers /tmp/keys)
+          uv run tender-intel seed
+          nohup uv run uvicorn tender_intelligence.api:app --host 127.0.0.1 --port 8101 > /tmp/api.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8101/api/health && break; sleep 1; done
+      - name: Browser smoke test
+        working-directory: frontend
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+          pnpm e2e
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose build
