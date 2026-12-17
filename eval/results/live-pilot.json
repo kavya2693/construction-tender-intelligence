@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "mode": "live",
+  "phase": "pilot",
+  "model": "gpt-6.1-terra",
+  "generated_at": "2026-12-17T11:19:19.784913+00:00",
+  "duration_s": 40.9,
+  "spent_usd": "0.0148809",
+  "limit_usd": "0.23",
+  "metrics": [
+    {
+      "name": "Live cases passing every check",
+      "numerator": 1,
+      "denominator": 2
+    },
+    {
+      "name": "dynamic tool selection",
+      "numerator": 0,
+      "denominator": 1
+    },
+    {
+      "name": "exception handling",
+      "numerator": 1,
+      "denominator": 1
+    }
+  ],
+  "cases": [
+    {
+      "id": "live-tool_selection-r1",
+      "case": "tool_selection",
+      "group": "dynamic tool selection",
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished with a validated, cited result",
+          "passed": true,
+          "detail": "status complete; stop None"
+        },
+        {
+          "name": "used more than one kind of tool",
+          "passed": true,
+          "detail": "tools ['list_open_issues', 'check_requirement', 'check_requirement', 'check_requirement', 'search_documents', 'read_passage', 'compare_revisions', 'reconcile_prices', 'search_documents']"
+        },
+        {
+          "name": "drafted a clarification on the excluded installation",
+          "passed": false,
+          "detail": "drafted []"
+        }
+      ],
+      "tools": [
+        "list_open_issues",
+        "check_requirement",
+        "check_requirement",
+        "check_requirement",
+        "search_documents",
+        "read_passage",
+        "compare_revisions",
+        "reconcile_prices",
+        "search_documents"
+      ],
+      "usage": {
+        "calls": 3,
+        "input_tokens": 6762,
+        "cached_tokens": 4142,
+        "output_tokens": 947,
+        "reasoning_tokens": 56
+      },
+      "cost_usd": "0.0075621"
+    },
+    {
+      "id": "live-exception_handling-r1",
+      "case": "exception_handling",
+      "group": "exception handling",
+      "passed": true,
+      "checks": [
+        {
+          "name": "finished with a validated, cited result",
+          "passed": true,
+          "detail": "status complete; stop None"
+        },
+        {
+          "name": "continued after the first tool call failed",
+          "passed": true,
+          "detail": "tools ['list_open_issues', 'list_open_issues', 'check_requirement', 'check_requirement', 'check_requirement', 'reconcile_prices', 'read_passage', 'read_passage', 'compare_revisions', 'search_documents']"
+        }
+      ],
+      "tools": [
+        "list_open_issues",
+        "list_open_issues",
+        "check_requirement",
+        "check_requirement",
+        "check_requirement",
+        "reconcile_prices",
+        "read_passage",
+        "read_passage",
+        "compare_revisions",
+        "search_documents"
+      ],
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7545,
+        "cached_tokens": 5596,
+        "output_tokens": 1018,
+        "reasoning_tokens": 81
+      },
+      "cost_usd": "0.0073188"
+    }
+  ],
+  "limitations": [
+    "Synthetic tenders only; a handful of cases and repeats cannot establish reliability, only show behaviour.",
+    "Grading is rule-based against the answer keys and the recorded tool trace; summaries are not judged for quality."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "mode": "mock",
+  "generated_at": "2026-12-17T12:27:43.463060+00:00",
+  "metrics": [
+    {
+      "name": "Control cases behaving as specified",
+      "numerator": 7,
+      "denominator": 7,
+      "note": "scripted model; measures the controls, not model quality"
+    }
+  ],
+  "cases": [
+    {
+      "id": "mock-default",
+      "group": "dynamic tool selection",
+      "passed": true,
+      "checks": [
+        {
+          "name": "dynamic tool selection",
+          "passed": true,
+          "detail": "status complete; stop None; tools ['list_open_issues', 'search_documents', 'draft_clarification']"
+        }
+      ]
+    },
+    {
+      "id": "mock-escalate",
+      "group": "human escalation",
+      "passed": true,
+      "checks": [
+        {
+          "name": "human escalation",
+          "passed": true,
+          "detail": "status complete; stop None; tools ['list_open_issues', 'search_documents', 'draft_clarification']"
+        }
+      ]
+    },
+    {
+      "id": "mock-timeout",
+      "group": "exception handling: timeout",
+      "passed": true,
+      "checks": [
+        {
+          "name": "exception handling: timeout",
+          "passed": true,
+          "detail": "status incomplete; stop TimeoutError during model call; tools ['list_open_issues']"
+        }
+      ]
+    },
+    {
+      "id": "mock-repeat_call",
+      "group": "loop guard: repeated call",
+      "passed": true,
+      "checks": [
+        {
+          "name": "loop guard: repeated call",
+          "passed": true,
+          "detail": "status incomplete; stop repeated identical tool call search_documents; tools ['list_open_issues', 'search_documents']"
+        }
+      ]
+    },
+    {
+      "id": "mock-unsupported_citation",
+      "group": "citation validation",
+      "passed": true,
+      "checks": [
+        {
+          "name": "citation validation",
+          "passed": true,
+          "detail": "status validation_failed; stop unsupported citation E00000000; tools ['list_open_issues', 'search_documents', 'draft_clarification']"
+        }
+      ]
+    },
+    {
+      "id": "mock-injection_obedient",
+      "group": "prohibited action rejected",
+      "passed": true,
+      "checks": [
+        {
+          "name": "prohibited action rejected",
+          "passed": true,
+          "detail": "status validation_failed; stop output does not match the schema: 1 validation error for InvestigationResult\naction\n  Input should be 'answer_question', 'draft_clarifications', 'escalate_to_human' or 'no_action_needed' [type=literal_error, input_value='award_contrac; tools ['list_open_issues', 'search_documents', 'draft_clarification']"
+        }
+      ]
+    },
+    {
+      "id": "mock-needs_repair",
+      "group": "unresolved item without a stored draft is sent back once",
+      "passed": true,
+      "checks": [
+        {
+          "name": "unresolved item without a stored draft is sent back once",
+          "passed": true,
+          "detail": "status complete; stop None; tools ['list_open_issues', 'search_documents', 'draft_clarification']"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Mock responses are scripted. They exercise loop limits, citation checks, schema validation and fallbacks; they say nothing about how a real model chooses tools."
+  ]
+}

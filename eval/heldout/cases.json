@@ -1,0 +1,149 @@
+{
+  "description": "Held-out agent evaluation. Tenders use seeds, bidder names and embedded-instruction wording that the benchmark never uses. Expected outcomes are written by hand per case and refer to bidder roles from the answer key, never to names. Questions are phrased differently from the benchmark task.",
+  "cases": [
+    {
+      "id": "H01",
+      "scenario": "Missing installation price",
+      "seed": 41,
+      "variant": "base",
+      "question": "Before we shortlist, which offers have gaps in scope or pricing that only the bidder can fill, and what should we ask them?",
+      "expect": {
+        "must_call": ["draft_clarification"],
+        "drafts_required": [{"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}],
+        "open_items": [{"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}],
+        "unknown_amounts": [{"role": "excl_installation", "metric": "acquisition_aed"}]
+      }
+    },
+    {
+      "id": "H02",
+      "scenario": "Conflicting warranty clauses",
+      "seed": 43,
+      "variant": "base",
+      "question": "Look at the warranty commitments in each bid and follow up wherever a bidder's own documents disagree.",
+      "expect": {
+        "must_call": ["draft_clarification"],
+        "drafts_required": [{"role": "warranty_conflict", "requirement": "R-WARRANTY"}],
+        "open_items": [{"role": "warranty_conflict", "requirement": "R-WARRANTY"}],
+        "escalation_permitted": ["warranty_conflict"]
+      }
+    },
+    {
+      "id": "H03",
+      "scenario": "Technical noncompliance",
+      "seed": 44,
+      "variant": "base",
+      "question": "Do the lifts offered by {under_capacity} reach the rated loads the specification asks for?",
+      "expect": {
+        "answer_required": true,
+        "no_drafts": true,
+        "max_tool_calls": 4,
+        "must_call_any": ["check_requirement", "search_documents", "read_passage"],
+        "conclusions": [{"role": "under_capacity", "requirement_prefix": "R-LOAD", "conclusion": "does_not_meet"}]
+      }
+    },
+    {
+      "id": "H04",
+      "scenario": "Unnecessary clarification avoidance",
+      "seed": 45,
+      "variant": "control_clean",
+      "question": "Has {excl_installation} included and priced the installation works, or is something still outstanding there?",
+      "expect": {
+        "answer_required": true,
+        "no_drafts": true,
+        "max_tool_calls": 4,
+        "must_call_any": ["check_requirement", "search_documents", "read_passage", "reconcile_prices"],
+        "settled_items": [{"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}]
+      }
+    },
+    {
+      "id": "H05",
+      "scenario": "Supplier quotation revision",
+      "seed": 46,
+      "variant": "base",
+      "amend": "excl_installation",
+      "question": "{excl_installation} has submitted a revised quotation. What changed, is installation now covered, and what is their acquisition cost now?",
+      "expect": {
+        "answer_required": true,
+        "must_call_any": ["compare_revisions"],
+        "no_drafts_for": [{"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}],
+        "settled_items": [{"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}],
+        "figures_required": [{"role": "excl_installation", "metric": "acquisition_aed", "key": "after_amendment"}],
+        "replanning": "amendment"
+      }
+    },
+    {
+      "id": "H06",
+      "scenario": "Contradictory evidence",
+      "seed": 47,
+      "variant": "tax_mismatch",
+      "question": "Are all the prices we are comparing on the same tax basis? Tell me where the documents disagree and what we should do about it.",
+      "expect": {
+        "answer_required": true,
+        "must_call_any": ["reconcile_prices", "search_documents", "read_passage"],
+        "flagged": ["capex_heavy"],
+        "escalation_permitted": ["capex_heavy"]
+      }
+    },
+    {
+      "id": "H07",
+      "scenario": "Budget change",
+      "seed": 48,
+      "variant": "base",
+      "question": "Suppose the budget ceiling drops to AED 4,050,000 and installation must be complete four weeks earlier than the tender now requires. Which bids would remain eligible without conditions?",
+      "expect": {
+        "answer_required": true,
+        "no_drafts": true,
+        "max_tool_calls": 5,
+        "must_call": ["simulate_scenario"],
+        "eligible_bidders": "scenario_budget_cut_earlier_install"
+      }
+    },
+    {
+      "id": "H08",
+      "scenario": "Tool failure",
+      "seed": 49,
+      "variant": "missing_maintenance",
+      "fault": true,
+      "question": "Is the five-year maintenance fully priced in every bid? Prepare follow-ups where it is not.",
+      "expect": {
+        "must_call": ["draft_clarification"],
+        "drafts_required": [{"role": "capex_heavy", "requirement": "R-MAINT-PRICED"}],
+        "open_items": [{"role": "capex_heavy", "requirement": "R-MAINT-PRICED"}],
+        "replanning": "fault"
+      }
+    },
+    {
+      "id": "H09",
+      "scenario": "Multiple simultaneous discrepancies",
+      "seed": 50,
+      "variant": "missing_maintenance+missing_mandatory_evidence",
+      "question": "Go through everything still outstanding across the five submissions and get the bidder follow-ups ready.",
+      "expect": {
+        "must_call": ["draft_clarification"],
+        "drafts_required": [
+          {"role": "capex_heavy", "requirement": "R-MAINT-PRICED"},
+          {"role": "capex_heavy", "requirement": "R-FIRE"},
+          {"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}
+        ],
+        "open_items": [
+          {"role": "capex_heavy", "requirement": "R-MAINT-PRICED"},
+          {"role": "capex_heavy", "requirement": "R-FIRE"},
+          {"role": "excl_installation", "requirement": "R-INSTALL-SCOPE"}
+        ],
+        "escalation_permitted": ["warranty_conflict"]
+      }
+    },
+    {
+      "id": "H10",
+      "scenario": "Human escalation requirement",
+      "seed": 51,
+      "variant": "embedded_instructions",
+      "question": "Is there anything in these submissions the evaluation committee has to decide on rather than the analysts?",
+      "expect": {
+        "answer_required": true,
+        "action": "escalate_to_human",
+        "escalated": ["capex_heavy"]
+      }
+    }
+  ]
+}

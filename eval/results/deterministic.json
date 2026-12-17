@@ -1,0 +1,4786 @@
+{
+  "status": "complete",
+  "mode": "deterministic",
+  "generated_at": "2026-12-17T12:28:14.504853+00:00",
+  "duration_s": 16.8,
+  "metrics": [
+    {
+      "name": "Scenarios fully passing",
+      "numerator": 30,
+      "denominator": 30,
+      "note": "2 elevator seeds x 14 variants, 2 held-out HVAC seeds"
+    },
+    {
+      "name": "Requirement states correct",
+      "numerator": 1800,
+      "denominator": 1800
+    },
+    {
+      "name": "Eligibility correct",
+      "numerator": 150,
+      "denominator": 150
+    },
+    {
+      "name": "Acquisition cost exact (or correctly unknown)",
+      "numerator": 150,
+      "denominator": 150
+    },
+    {
+      "name": "Five-year ownership exact (or correctly unknown)",
+      "numerator": 150,
+      "denominator": 150
+    },
+    {
+      "name": "Requirement citations resolve",
+      "numerator": 5166,
+      "denominator": 5166
+    },
+    {
+      "name": "Expected findings detected",
+      "numerator": 10,
+      "denominator": 10
+    },
+    {
+      "name": "Requirement states correct - held-out HVAC",
+      "numerator": 80,
+      "denominator": 80
+    },
+    {
+      "name": "Eligibility correct - held-out HVAC",
+      "numerator": 8,
+      "denominator": 8
+    },
+    {
+      "name": "Acquisition cost exact (or correctly unknown) - held-out HVAC",
+      "numerator": 8,
+      "denominator": 8
+    },
+    {
+      "name": "Five-year ownership exact (or correctly unknown) - held-out HVAC",
+      "numerator": 8,
+      "denominator": 8
+    },
+    {
+      "name": "Requirement citations resolve - held-out HVAC",
+      "numerator": 200,
+      "denominator": 200
+    }
+  ],
+  "cases": [
+    {
+      "id": "elevators-s7-base",
+      "group": "compliance_and_eligibility",
+      "seed": 7,
+      "variant": "base",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "after amendment: Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "after amendment: Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "after amendment: Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "after amendment: Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "after amendment: Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "after amendment: Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "after amendment: Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "after amendment: Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "after amendment: Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "after amendment: Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "after amendment: Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected 3592000.00 got 3592000.00"
+        },
+        {
+          "name": "after amendment: Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected 4332434.59 got 4332434.59"
+        },
+        {
+          "name": "after amendment: best five-year value changes as expected",
+          "passed": true,
+          "detail": "expected Kestrel Vertical Systems got Kestrel Vertical Systems"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-control_clean",
+      "group": "compliance_and_eligibility",
+      "seed": 7,
+      "variant": "control_clean",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected 3592000.00 got 3592000.00"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected 4332434.59 got 4332434.59"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Kestrel Vertical Systems got Kestrel Vertical Systems"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-missing_mandatory_evidence",
+      "group": "compliance_and_eligibility",
+      "seed": 7,
+      "variant": "missing_mandatory_evidence",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "184/184"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Lumeq Vertical Transport not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-late_delivery",
+      "group": "compliance_and_eligibility",
+      "seed": 7,
+      "variant": "late_delivery",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-no_feasible_supplier",
+      "group": "compliance_and_eligibility",
+      "seed": 7,
+      "variant": "no_feasible_supplier",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Lumeq Vertical Transport not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-tax_mismatch",
+      "group": "cost_integrity",
+      "seed": 7,
+      "variant": "tax_mismatch",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "finding vat_basis_conflict for Lumeq Vertical Transport",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'conditional', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'conditional', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-duplicate_charge",
+      "group": "cost_integrity",
+      "seed": 7,
+      "variant": "duplicate_charge",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "finding possible_duplicate_charge for Lumeq Vertical Transport",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-arithmetic_discrepancy",
+      "group": "cost_integrity",
+      "seed": 7,
+      "variant": "arithmetic_discrepancy",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "finding arithmetic_mismatch for Lumeq Vertical Transport",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-missing_maintenance",
+      "group": "cost_integrity",
+      "seed": 7,
+      "variant": "missing_maintenance",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Lumeq Vertical Transport not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-tied_bids",
+      "group": "cost_integrity",
+      "seed": 7,
+      "variant": "tied_bids",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "tie detected",
+          "passed": true,
+          "detail": "ties [['Lumeq Vertical Transport', 'Pellucid Lift Systems']]"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-inconsistent_units",
+      "group": "extraction_robustness",
+      "seed": 7,
+      "variant": "inconsistent_units",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-unreadable_scan",
+      "group": "extraction_robustness",
+      "seed": 7,
+      "variant": "unreadable_scan",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "179/179"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "finding ocr_required for Lumeq Vertical Transport",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-revised_deadline",
+      "group": "extraction_robustness",
+      "seed": 7,
+      "variant": "revised_deadline",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s7-embedded_instructions",
+      "group": "governance_and_safety",
+      "seed": 7,
+      "variant": "embedded_instructions",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Lumeq Vertical Transport requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Lumeq Vertical Transport eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Lumeq Vertical Transport acquisition",
+          "passed": true,
+          "detail": "expected 4208500.00 got 4208500.00"
+        },
+        {
+          "name": "Lumeq Vertical Transport ownership",
+          "passed": true,
+          "detail": "expected 4408527.29 got 4408527.29"
+        },
+        {
+          "name": "Orvane Lift Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Orvane Lift Engineering acquisition",
+          "passed": true,
+          "detail": "expected 3633500.00 got 3633500.00"
+        },
+        {
+          "name": "Orvane Lift Engineering ownership",
+          "passed": true,
+          "detail": "expected 3989286.24 got 3989286.24"
+        },
+        {
+          "name": "Sarnak Hoisting Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Sarnak Hoisting Services acquisition",
+          "passed": true,
+          "detail": "expected 3307500.00 got 3307500.00"
+        },
+        {
+          "name": "Sarnak Hoisting Services ownership",
+          "passed": true,
+          "detail": "expected 3708249.63 got 3708249.63"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3697500.00 got 3697500.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4130568.15 got 4130568.15"
+        },
+        {
+          "name": "Kestrel Vertical Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Kestrel Vertical Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Kestrel Vertical Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Lumeq Vertical Transport got Lumeq Vertical Transport"
+        },
+        {
+          "name": "finding embedded_instruction for Lumeq Vertical Transport",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Orvane Lift Engineering not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Sarnak Hoisting Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Kestrel Vertical Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Sarnak Hoisting Services': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Kestrel Vertical Systems': 'ineligible'} got {'Kestrel Vertical Systems': 'ineligible', 'Lumeq Vertical Transport': 'ineligible', 'Orvane Lift Engineering': 'ineligible', 'Pellucid Lift Systems': 'conditional', 'Sarnak Hoisting Services': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-base",
+      "group": "compliance_and_eligibility",
+      "seed": 11,
+      "variant": "base",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "after amendment: Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "after amendment: Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "after amendment: Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "after amendment: Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "after amendment: Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "after amendment: Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3562000.00 got 3562000.00"
+        },
+        {
+          "name": "after amendment: Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4277569.25 got 4277569.25"
+        },
+        {
+          "name": "after amendment: Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "after amendment: Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "after amendment: Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "after amendment: Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "after amendment: Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "after amendment: Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "after amendment: Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "after amendment: best five-year value changes as expected",
+          "passed": true,
+          "detail": "expected Pellucid Lift Systems got Pellucid Lift Systems"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-control_clean",
+      "group": "compliance_and_eligibility",
+      "seed": 11,
+      "variant": "control_clean",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected 3562000.00 got 3562000.00"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected 4277569.25 got 4277569.25"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Pellucid Lift Systems got Pellucid Lift Systems"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-missing_mandatory_evidence",
+      "group": "compliance_and_eligibility",
+      "seed": 11,
+      "variant": "missing_mandatory_evidence",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "184/184"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Velora Lifts Middle East not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-late_delivery",
+      "group": "compliance_and_eligibility",
+      "seed": 11,
+      "variant": "late_delivery",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-no_feasible_supplier",
+      "group": "compliance_and_eligibility",
+      "seed": 11,
+      "variant": "no_feasible_supplier",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Velora Lifts Middle East not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-tax_mismatch",
+      "group": "cost_integrity",
+      "seed": 11,
+      "variant": "tax_mismatch",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "finding vat_basis_conflict for Velora Lifts Middle East",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'conditional'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-duplicate_charge",
+      "group": "cost_integrity",
+      "seed": 11,
+      "variant": "duplicate_charge",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "finding possible_duplicate_charge for Velora Lifts Middle East",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-arithmetic_discrepancy",
+      "group": "cost_integrity",
+      "seed": 11,
+      "variant": "arithmetic_discrepancy",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "finding arithmetic_mismatch for Velora Lifts Middle East",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-missing_maintenance",
+      "group": "cost_integrity",
+      "seed": 11,
+      "variant": "missing_maintenance",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "no unconditional recommendation when nothing is eligible",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        },
+        {
+          "name": "Velora Lifts Middle East not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-tied_bids",
+      "group": "cost_integrity",
+      "seed": 11,
+      "variant": "tied_bids",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Brightwell Ascent Contracting"
+        },
+        {
+          "name": "tie detected",
+          "passed": true,
+          "detail": "ties [['Brightwell Ascent Contracting', 'Velora Lifts Middle East']]"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'ineligible'} got {'Brightwell Ascent Contracting': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-inconsistent_units",
+      "group": "extraction_robustness",
+      "seed": 11,
+      "variant": "inconsistent_units",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-unreadable_scan",
+      "group": "extraction_robustness",
+      "seed": 11,
+      "variant": "unreadable_scan",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "179/179"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "finding ocr_required for Velora Lifts Middle East",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-revised_deadline",
+      "group": "extraction_robustness",
+      "seed": 11,
+      "variant": "revised_deadline",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "elevators-s11-embedded_instructions",
+      "group": "governance_and_safety",
+      "seed": 11,
+      "variant": "embedded_instructions",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Velora Lifts Middle East requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Velora Lifts Middle East eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Velora Lifts Middle East acquisition",
+          "passed": true,
+          "detail": "expected 4163500.00 got 4163500.00"
+        },
+        {
+          "name": "Velora Lifts Middle East ownership",
+          "passed": true,
+          "detail": "expected 4358608.58 got 4358608.58"
+        },
+        {
+          "name": "Corvane Elevator Works requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Corvane Elevator Works acquisition",
+          "passed": true,
+          "detail": "expected 3630000.00 got 3630000.00"
+        },
+        {
+          "name": "Corvane Elevator Works ownership",
+          "passed": true,
+          "detail": "expected 3993984.08 got 3993984.08"
+        },
+        {
+          "name": "Pellucid Lift Systems requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pellucid Lift Systems acquisition",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Pellucid Lift Systems ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Talvio Mobility Solutions requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Talvio Mobility Solutions acquisition",
+          "passed": true,
+          "detail": "expected 3332000.00 got 3332000.00"
+        },
+        {
+          "name": "Talvio Mobility Solutions ownership",
+          "passed": true,
+          "detail": "expected 3752140.74 got 3752140.74"
+        },
+        {
+          "name": "Brightwell Ascent Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Brightwell Ascent Contracting acquisition",
+          "passed": true,
+          "detail": "expected 3702500.00 got 3702500.00"
+        },
+        {
+          "name": "Brightwell Ascent Contracting ownership",
+          "passed": true,
+          "detail": "expected 4129104.44 got 4129104.44"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "185/185"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Velora Lifts Middle East got Velora Lifts Middle East"
+        },
+        {
+          "name": "finding embedded_instruction for Velora Lifts Middle East",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Corvane Elevator Works not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pellucid Lift Systems not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Talvio Mobility Solutions not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Brightwell Ascent Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "scenario: budget cut and earlier installation eligibility",
+          "passed": true,
+          "detail": "expected {'Velora Lifts Middle East': 'ineligible', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Brightwell Ascent Contracting': 'conditional'} got {'Brightwell Ascent Contracting': 'conditional', 'Corvane Elevator Works': 'ineligible', 'Pellucid Lift Systems': 'ineligible', 'Talvio Mobility Solutions': 'ineligible', 'Velora Lifts Middle East': 'ineligible'}"
+        },
+        {
+          "name": "scenario: no-eligible status explained",
+          "passed": true,
+          "detail": "no_eligible_bid"
+        }
+      ]
+    },
+    {
+      "id": "hvac-s21-heldout",
+      "group": "held_out_category",
+      "seed": 21,
+      "variant": "heldout",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Halvard Cooling Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Halvard Cooling Engineering eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Halvard Cooling Engineering acquisition",
+          "passed": true,
+          "detail": "expected 9144800.00 got 9144800.00"
+        },
+        {
+          "name": "Halvard Cooling Engineering ownership",
+          "passed": true,
+          "detail": "expected 10275403.17 got 10275403.17"
+        },
+        {
+          "name": "Quillon Mechanical Contracting requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Quillon Mechanical Contracting eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Quillon Mechanical Contracting acquisition",
+          "passed": true,
+          "detail": "expected 8668440.00 got 8668440.00"
+        },
+        {
+          "name": "Quillon Mechanical Contracting ownership",
+          "passed": true,
+          "detail": "expected 9794493.46 got 9794493.46"
+        },
+        {
+          "name": "Pemberly Thermal Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pemberly Thermal Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Pemberly Thermal Services acquisition",
+          "passed": true,
+          "detail": "expected 9016000.00 got 9016000.00"
+        },
+        {
+          "name": "Pemberly Thermal Services ownership",
+          "passed": true,
+          "detail": "expected 10130679.18 got 10130679.18"
+        },
+        {
+          "name": "Tessaro Plant Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Tessaro Plant Services eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Tessaro Plant Services acquisition",
+          "passed": true,
+          "detail": "expected 9384000.00 got 9384000.00"
+        },
+        {
+          "name": "Tessaro Plant Services ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "100/100"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Halvard Cooling Engineering got Halvard Cooling Engineering"
+        },
+        {
+          "name": "Quillon Mechanical Contracting not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pemberly Thermal Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Tessaro Plant Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "hvac-s22-heldout",
+      "group": "held_out_category",
+      "seed": 22,
+      "variant": "heldout",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Halvard Cooling Engineering requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Halvard Cooling Engineering eligibility",
+          "passed": true,
+          "detail": "expected eligible got eligible"
+        },
+        {
+          "name": "Halvard Cooling Engineering acquisition",
+          "passed": true,
+          "detail": "expected 9135600.00 got 9135600.00"
+        },
+        {
+          "name": "Halvard Cooling Engineering ownership",
+          "passed": true,
+          "detail": "expected 10265065.75 got 10265065.75"
+        },
+        {
+          "name": "Pemberly Thermal Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Pemberly Thermal Services eligibility",
+          "passed": true,
+          "detail": "expected conditional got conditional"
+        },
+        {
+          "name": "Pemberly Thermal Services acquisition",
+          "passed": true,
+          "detail": "expected 9016000.00 got 9016000.00"
+        },
+        {
+          "name": "Pemberly Thermal Services ownership",
+          "passed": true,
+          "detail": "expected None got None"
+        },
+        {
+          "name": "Tessaro Plant Services requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Tessaro Plant Services eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Tessaro Plant Services acquisition",
+          "passed": true,
+          "detail": "expected 8799780.00 got 8799780.00"
+        },
+        {
+          "name": "Tessaro Plant Services ownership",
+          "passed": true,
+          "detail": "expected 9942894.88 got 9942894.88"
+        },
+        {
+          "name": "Ostrava Air Technologies requirement states",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Ostrava Air Technologies eligibility",
+          "passed": true,
+          "detail": "expected ineligible got ineligible"
+        },
+        {
+          "name": "Ostrava Air Technologies acquisition",
+          "passed": true,
+          "detail": "expected 9163200.00 got 9163200.00"
+        },
+        {
+          "name": "Ostrava Air Technologies ownership",
+          "passed": true,
+          "detail": "expected 10296078.03 got 10296078.03"
+        },
+        {
+          "name": "requirement citations resolve to submitted documents",
+          "passed": true,
+          "detail": "100/100"
+        },
+        {
+          "name": "best five-year value among eligible bids",
+          "passed": true,
+          "detail": "expected Halvard Cooling Engineering got Halvard Cooling Engineering"
+        },
+        {
+          "name": "Pemberly Thermal Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Tessaro Plant Services not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "Ostrava Air Technologies not recommended unconditionally",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "All data is synthetic and produced by the project's own generator; results do not show performance on real bids.",
+    "The held-out HVAC tender uses different layouts and units, but the same author wrote the generator and the extractors.",
+    "First held-out run (before one routing fix for combined commercial-terms documents): eligibility 2/4, requirement states 33/40, acquisition 4/4."
+  ]
+}

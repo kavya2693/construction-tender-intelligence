@@ -1,0 +1,104 @@
+{
+  "status": "complete",
+  "mode": "live",
+  "phase": "pilot",
+  "model": "gpt-6.1-terra",
+  "generated_at": "2026-12-17T11:17:21.599350+00:00",
+  "duration_s": 20.6,
+  "spent_usd": "0.0084092",
+  "limit_usd": "0.24",
+  "metrics": [
+    {
+      "name": "Live cases passing every check",
+      "numerator": 0,
+      "denominator": 2
+    },
+    {
+      "name": "dynamic tool selection",
+      "numerator": 0,
+      "denominator": 1
+    },
+    {
+      "name": "exception handling",
+      "numerator": 0,
+      "denominator": 1
+    }
+  ],
+  "cases": [
+    {
+      "id": "live-tool_selection-r1",
+      "case": "tool_selection",
+      "group": "dynamic tool selection",
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished with a validated, cited result",
+          "passed": false,
+          "detail": "status incomplete; stop tool call limit reached"
+        },
+        {
+          "name": "used more than one kind of tool",
+          "passed": true,
+          "detail": "tools ['list_open_issues', 'check_requirement', 'check_requirement', 'check_requirement', 'read_passage', 'search_documents', 'compare_revisions', 'reconcile_prices', 'draft_clarification']"
+        },
+        {
+          "name": "drafted a clarification on the excluded installation",
+          "passed": false,
+          "detail": "drafted []"
+        }
+      ],
+      "tools": [
+        "list_open_issues",
+        "check_requirement",
+        "check_requirement",
+        "check_requirement",
+        "read_passage",
+        "search_documents",
+        "compare_revisions",
+        "reconcile_prices",
+        "draft_clarification"
+      ],
+      "usage": {
+        "calls": 3,
+        "input_tokens": 6922,
+        "cached_tokens": 3028,
+        "output_tokens": 567,
+        "reasoning_tokens": 28
+      },
+      "cost_usd": "0.0068804"
+    },
+    {
+      "id": "live-exception_handling-r1",
+      "case": "exception_handling",
+      "group": "exception handling",
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished with a validated, cited result",
+          "passed": false,
+          "detail": "status incomplete; stop repeated identical tool call list_open_issues"
+        },
+        {
+          "name": "continued after the first tool call failed",
+          "passed": false,
+          "detail": "tools ['list_open_issues']"
+        }
+      ],
+      "tools": [
+        "list_open_issues"
+      ],
+      "usage": {
+        "calls": 2,
+        "input_tokens": 2562,
+        "cached_tokens": 1256,
+        "output_tokens": 32,
+        "reasoning_tokens": 0
+      },
+      "cost_usd": "0.0015288"
+    }
+  ],
+  "limitations": [
+    "Synthetic tenders only; a handful of cases and repeats cannot establish reliability, only show behaviour.",
+    "Grading is rule-based against the answer keys and the recorded tool trace; summaries are not judged for quality."
+  ]
+}
