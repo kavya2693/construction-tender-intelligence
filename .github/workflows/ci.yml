@@ -71,7 +71,8 @@ jobs:
       - run: pnpm build
 
   browser-smoke:
-    runs-on: ubuntu-latest
+    # Playwright's bundled Chromium does not yet install on the newest ubuntu-latest image.
+    runs-on: ubuntu-24.04
     needs: [backend, frontend]
     services:
       postgres:
