@@ -55,10 +55,6 @@ class Score(BaseModel):
     high: Decimal
     basis: str
 
-    @property
-    def exact(self) -> bool:
-        return self.low == self.high
-
 
 class SupplierResult(BaseModel):
     supplier: str

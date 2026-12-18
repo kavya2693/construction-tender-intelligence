@@ -2,7 +2,6 @@ from decimal import Decimal
 
 import pytest
 
-from tender_intelligence.domain import parse_amount
 from tender_intelligence.extraction import parsers
 
 
@@ -33,5 +32,6 @@ def test_durations_convert_to_weeks() -> None:
 
 
 def test_amounts_are_decimal_and_unknown_stays_none() -> None:
-    assert parse_amount("AED 4,208,500.00") == Decimal("4208500.00")
-    assert parse_amount("to be advised") is None
+    assert parsers.money_values("AED 4,208,500.00") == [Decimal("4208500.00")]
+    assert parsers.money_values("(45,000.00) credit") == [Decimal("-45000.00")]
+    assert parsers.money_values("to be advised") == []

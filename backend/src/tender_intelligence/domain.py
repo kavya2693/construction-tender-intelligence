@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
+from decimal import ROUND_HALF_UP, Decimal
 from typing import Any, Literal
 
 from pydantic import BaseModel, Field
@@ -15,34 +15,6 @@ MONEY = Decimal("0.01")
 def money(x: Decimal | int | str) -> Decimal:
     return Decimal(x).quantize(MONEY, rounding=ROUND_HALF_UP)
 
-
-def parse_amount(text: str) -> Decimal | None:
-    """Parses '1,234.50', '(45,000.00)' or '-45000' into Decimal. Returns None if not numeric."""
-    t = text.strip().replace("AED", "").replace("Dhs", "").replace(" ", "")
-    neg = (t.startswith("(") and t.endswith(")")) or t.startswith("-")
-    t = t.strip("()-").replace(",", "")
-    try:
-        v = Decimal(t)
-    except (InvalidOperation, ValueError):
-        return None
-    return -v if neg else v
-
-
-DocType = Literal[
-    "rfp",
-    "specification",
-    "evaluation_policy",
-    "boq",
-    "supplier_history",
-    "quotation",
-    "commercial_workbook",
-    "technical_submission",
-    "warranty",
-    "maintenance",
-    "contract_conditions",
-    "message",
-    "other",
-]
 
 ComplianceState = Literal["pass", "fail", "unknown", "conflicting"]
 
