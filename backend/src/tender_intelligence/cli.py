@@ -124,39 +124,6 @@ def cmd_eval_live(a: argparse.Namespace) -> None:
     print(f"spent USD {result['spent_usd']} of {result['limit_usd']}; written {path}")
 
 
-# Read-only operations an assistant connector may call. Decisions, uploads, parameter changes and
-# anything that starts paid work stay out of the connector.
-CONNECTOR_SCOPE = {
-    ("/api/tenders", "get"),
-    ("/api/tenders/{tid}", "get"),
-    ("/api/tenders/{tid}/evaluation", "get"),
-    ("/api/tenders/{tid}/scenario", "post"),
-    ("/api/tenders/{tid}/search", "get"),
-    ("/api/tenders/{tid}/clarifications", "get"),
-    ("/api/tenders/{tid}/runs", "get"),
-    ("/api/tenders/{tid}/runs/{rid}", "get"),
-}
-
-
-def cmd_export_openapi(a: argparse.Namespace) -> None:
-    from .api import app
-
-    spec = app.openapi()
-    if a.scope == "connector":
-        spec = json.loads(json.dumps(spec))
-        spec["paths"] = {
-            path: {m: op for m, op in ops.items() if (path, m) in CONNECTOR_SCOPE}
-            for path, ops in spec["paths"].items()
-            if any((path, m) in CONNECTOR_SCOPE for m in ops)
-        }
-        spec["info"]["title"] = "Tender Intelligence (read-only connector scope)"
-        spec["servers"] = [{"url": a.server}]
-    out = Path(a.out)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(spec, indent=2) + "\n")
-    print(f"{len(spec['paths'])} paths written to {out}")
-
-
 def cmd_fetch_embeddings(_: argparse.Namespace) -> None:
     target = get_settings().embedding_model_dir
     print(f"Downloading minishlab/potion-base-8M (about 30 MB, MIT licence) to {target}")
@@ -197,11 +164,6 @@ def main() -> None:
     p.add_argument("--suite", choices=["benchmark", "heldout"], default="benchmark")
     p.add_argument("--label", help="name for the results file: eval/results/live-<suite>-<label>.json")
     p.set_defaults(fn=cmd_eval_live)
-    p = sub.add_parser("export-openapi")
-    p.add_argument("--scope", choices=["full", "connector"], default="connector")
-    p.add_argument("--server", default="https://tender-intelligence.example.invalid")
-    p.add_argument("--out", default=str(REPO_DIR / "docs" / "connectors" / "openapi-connector.json"))
-    p.set_defaults(fn=cmd_export_openapi)
     sub.add_parser("fetch-embeddings").set_defaults(fn=cmd_fetch_embeddings)
     args = ap.parse_args()
     args.fn(args)
